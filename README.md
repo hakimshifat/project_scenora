@@ -21,6 +21,6 @@ flutter pub get
 flutter run --dart-define=SCENORA_API_URL=http://10.0.2.2:8080
 ```
 
-On a physical Android device connected to the same network, use your development machine’s LAN address in **Profile → Settings → Backend server**.
+On a physical Android device connected to the same network, replace `10.0.2.2` with your development machine’s LAN address before the first login. You can change it later in **Profile → Settings → Backend server**.
 
 See the [backend README](server/README.md) for environment settings and routes, and [MVP status](docs_updated/BACKEND_STATUS.md) for implemented features and deployment requirements.
